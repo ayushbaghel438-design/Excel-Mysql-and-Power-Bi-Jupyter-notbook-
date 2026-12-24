@@ -3,7 +3,10 @@
 
 An end-to-end data analysis project on who buys, what sells, and how subscription and discounts relate to revenue.
 
-![Excel](https://img.shields.io/badge/Excel-217346) ![Python](https://img.shields.io/badge/Python-3776AB) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927)![Power BI](https://img.shields.io/badge/Power_BI-F2C811)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 ## Business Questions
 1. Which gender, age group and category bring in the most revenue?
